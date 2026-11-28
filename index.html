@@ -65,7 +65,8 @@ const $ = id => document.getElementById(id);
 let berhenti = false;
 let gagalList = [];
 
-try { $("worker").value = localStorage.getItem("worker") || ""; } catch (e) {}
+const WORKER_DEFAULT = "https://arsip.bangmii93.workers.dev";
+$("worker").value = WORKER_DEFAULT;
 
 function ambilIds() {
   const cocok = $("ids").value.match(/\d{8,20}/g) || [];
